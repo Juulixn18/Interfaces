@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Colonias</title>
+  <link rel="stylesheet" href="index.css">
+  <script src="index.js" defer></script>
+</head>
+<body>
+
+  <!-- CARRUSEL -->
+  <div class="carrusel">
+    <button id="btn-anterior">Anterior</button>
+    <img src="foto1.jpg" alt="Producto" width="300">
+    <button id="btn-siguiente">Siguiente</button>
+  </div>
+
+  <!-- PESTAÑAS -->
+  <div class="pestanas">
+    <button onclick="abrirPestana('info')">Información</button>
+    <button onclick="abrirPestana('opiniones')">Opiniones</button>
+
+    <div id="info" class="caja">
+      <p>Perfume amaderado con notas de cuero y sándalo.</p>
+    </div>
+
+    <div id="opiniones" class="caja" style="display: none;">
+      <p>★★★★★ Muy buen aroma y dura todo el día.</p>
+    </div>
+  </div>
+
+  
+</body>
+</html>

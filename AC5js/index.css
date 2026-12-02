@@ -1,0 +1,45 @@
+body {
+  background-color: #121212;
+  color: white;
+  font-family: Arial, sans-serif;
+  text-align: center;
+  padding-top: 40px;
+}
+
+.carrusel, .pestanas {
+  background-color: #1e1e1e;
+  width: 520px; /* Un poco más ancha para que quepa todo sin apretarse */
+  margin: 20px auto;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+/* Esto alinea los botones y la foto en una misma fila centrada */
+.carrusel {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+}
+
+.carrusel img {
+  width: 280px;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+button {
+  background-color: #333;
+  color: #e0c080;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.caja {
+  margin-top: 15px;
+  padding-top: 10px;
+  border-top: 1px solid #333;
+}
