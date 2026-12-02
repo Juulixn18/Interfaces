@@ -1,0 +1,85 @@
+body {
+  background-color: #181818;
+  color: white;
+  font-family: Arial, sans-serif;
+  padding: 20px;
+}
+
+section {
+  background-color: #242424;
+  padding: 15px;
+  margin-top: 20px;
+  border-radius: 8px;
+}
+
+/* --- EJERCICIO C2 --- */
+.activo {
+  background-color: #3a2e1c;
+}
+
+#caja-raton {
+  margin-top: 10px;
+  padding: 10px;
+  border: 1px solid gray;
+}
+
+/* --- EJERCICIO C3 --- */
+.btn-hamburguesa {
+  display: none;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.menu {
+  display: flex;
+  gap: 15px;
+}
+
+.menu a {
+  color: #e0c080;
+  text-decoration: none;
+}
+
+/* En móvil ocultamos el menú y sacamos el botón */
+@media (max-width: 600px) {
+  .btn-hamburguesa {
+    display: block;
+  }
+
+  .menu {
+    display: none;
+    flex-direction: column;
+    margin-top: 10px;
+  }
+
+  .menu.abierto {
+    display: flex;
+  }
+}
+
+/* --- EJERCICIO C4 --- */
+details {
+  margin-bottom: 10px;
+  background-color: #303030;
+  padding: 10px;
+  border-radius: 5px;
+}
+
+summary {
+  cursor: pointer;
+  font-weight: bold;
+  list-style: none;
+}
+
+summary::before {
+  content: "+ ";
+  color: #e0c080;
+}
+
+details[open] summary::before {
+  content: "- ";
+}
+
+summary:hover {
+  color: #e0c080;
+}
