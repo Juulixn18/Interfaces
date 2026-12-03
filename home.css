@@ -8,7 +8,6 @@
 body {
     font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
     min-height: 100vh;
-    /* Degradado oscuro elegante en el fondo */
     background: linear-gradient(135deg, #090d16 0%, #131b2e 50%, #1a1033 100%);
     color: #e2e8f0;
     display: flex;
@@ -17,11 +16,11 @@ body {
     padding: 40px 20px;
 }
 
-/* Tarjeta principal con efecto cristal oscuro */
+/* Tarjeta principal */
 .contenedor {
     width: 100%;
     max-width: 720px;
-    background: rgba(20, 27, 45, 0.75);
+    background: rgba(20, 27, 45, 0.78);
     backdrop-filter: blur(12px);
     border: 1px solid rgba(255, 255, 255, 0.08);
     border-radius: 16px;
@@ -43,13 +42,9 @@ body {
     margin-bottom: 10px;
 }
 
-/* Degradado en tu nombre */
 .saludo h1 span {
-    background: linear-gradient(90deg, #38bdf8, #818cf8, #c084fc);
-    -webkit-background-clip: text;
-    background-clip: text;
-    -webkit-text-fill-color: transparent;
-    color: transparent;
+    color: #818cf8;
+    text-shadow: 0 0 22px rgba(129, 140, 248, 0.45);
 }
 
 .saludo p {
@@ -65,7 +60,7 @@ body {
     margin-bottom: 15px;
 }
 
-/* Botón del repositorio principal (el enlace directo fuera del ul) */
+/* Botón del repositorio principal */
 .actividades > a {
     display: inline-block;
     text-decoration: none;
@@ -77,6 +72,7 @@ body {
     background: linear-gradient(90deg, #2563eb, #7c3aed);
     box-shadow: 0 4px 15px rgba(124, 58, 237, 0.35);
     transition: transform 0.2s ease, box-shadow 0.2s ease;
+    margin-bottom: 10px;
 }
 
 .actividades > a:hover {
@@ -90,14 +86,31 @@ body {
     display: flex;
     flex-direction: column;
     gap: 12px;
-    margin-top: 10px;
 }
 
-/* Oculta el <br> inicial para controlar el espacio limpiamente con margin */
+/* Ocultamos los <br> internos para controlar la separación con CSS */
 .actividades ul br {
     display: none;
 }
 
+/* Títulos de UNIDAD 3 y UNIDAD 4 */
+.actividades ul h1 {
+    font-size: 1.1rem;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    color: #c084fc;
+    margin-top: 22px;
+    margin-bottom: 4px;
+    padding-left: 12px;
+    border-left: 3px solid #7c3aed;
+}
+
+/* El primer título (UNIDAD 3) lleva un poco menos de margen superior */
+.actividades ul h1:first-of-type {
+    margin-top: 15px;
+}
+
+/* Tarjetas de cada actividad */
 .actividades li {
     background: rgba(15, 23, 42, 0.65);
     border: 1px solid rgba(255, 255, 255, 0.06);
