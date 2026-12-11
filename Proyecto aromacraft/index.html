@@ -4,21 +4,23 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Aroma Craft | Tienda de perfumes y creación a medida</title>
-    <link rel="" href="https://fonts.googleapis.com">
-    <link rel="" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Playfair+Display+SC:wght@400;700&family=Playfair:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/moodboard.css">
+    <link rel="stylesheet" href="css/estructura.css">
     <link rel="stylesheet" href="css/estilos.css">
 </head>
-<body>
+<body class="pagina-grid">
 
     <header class="cabecera">
-        <a href="#inicio" class="logo">Aroma Craft</a>
-        <nav class="menu">
+        <a href="index.html" class="logo">Aroma Craft</a>
+        <nav class="menu" aria-label="Menú principal">
             <ul>
-                <li><a href="#inicio">Inicio</a></li>
-                <li><a href="#catalogo">Catálogo y búsqueda</a></li>
-                <li><a href="#creador">Creador de perfumes</a></li>
-                <li><a href="#asesoria">Sobre nosotros / Asesoría</a></li>
+                <li><a href="index.html" class="activa">Inicio</a></li>
+                <li><a href="catalogo.html">Catálogo y búsqueda</a></li>
+                <li><a href="creador.html">Creador de perfumes</a></li>
+                <li><a href="asesoria.html">Sobre nosotros / Asesoría</a></li>
             </ul>
         </nav>
     </header>
@@ -32,9 +34,9 @@
                 Explora nuestras fragancias de autor o diseña la tuya paso a paso eligiendo cada nota. 
                 Te enviamos una muestra gratuita antes de confirmar tu botella definitiva.
             </p>
-            <nav class="botones-portada">
-                <a href="#creador" class="boton-rojo">Crear mi perfume</a>
-                <a href="#catalogo" class="boton-borde">Ver catálogo</a>
+            <nav class="botones-portada" aria-label="Accesos directos">
+                <a href="creador.html" class="boton-rojo">Crear mi perfume</a>
+                <a href="catalogo.html" class="boton-borde">Ver catálogo</a>
             </nav>
         </section>
 
@@ -46,35 +48,49 @@
 
             <section class="lista-perfumes">
                 <article class="tarjeta-perfume">
-                    <span class="uso">Día / Noche · Fresco Especiado</span>
-                    <h3>Sauvage · Dior</h3>
-                    <p class="notas"><strong>Salida:</strong> Bergamota de Calabria · <strong>Corazón:</strong> Pimienta de Sichuan y lavanda · <strong>Fondo:</strong> Ambroxan</p>
-                    <p class="descripcion">Un clásico versátil y limpio con una estela fresca y potente ideal para cualquier ocasión.</p>
-                    <a href="#catalogo" class="enlace-detalle">Ver ficha del producto</a>
-                </article>
-
-                <article class="tarjeta-perfume">
-                    <span class="uso">Noche · Oriental Intenso</span>
-                    <h3>Nefs · Nishane</h3>
-                    <p class="notas"><strong>Salida:</strong> Azafrán, miel e higo · <strong>Corazón:</strong> Rosa, osmanto y nuez moscada · <strong>Fondo:</strong> Oud, cuero y ámbar</p>
-                    <p class="descripcion">Fragancia nicho opulenta y profunda que combina notas orientales con un acabado amaderado.</p>
-                    <a href="#catalogo" class="enlace-detalle">Ver ficha del producto</a>
-                </article>
-
-                <article class="tarjeta-perfume">
-                    <span class="uso">Día / Noche · Amaderado Ámbar</span>
-                    <h3>Baccarat Rouge 540</h3>
-                    <p class="notas"><strong>Salida:</strong> Azafrán y jazmín · <strong>Corazón:</strong> Amberwood y ámbar gris · <strong>Fondo:</strong> Resina de abeto y cedro</p>
-                    <p class="descripcion">Aroma inconfundible y elegante con un equilibrio entre dulzor cristalino y maderas cálidas.</p>
-                    <a href="#catalogo" class="enlace-detalle">Ver ficha del producto</a>
-                </article>
-
-                <article class="tarjeta-perfume">
+                    <img src="img/sauvage dior.jpg"
+                         srcset="img/sauvage%20dior.jpg 400w, img/sauvage%20dior.jpg 1400w"
+                         sizes="(max-width: 600px) 400px, 1400px"
+                         alt="Frasco azul oscuro con tapón dorado de Xerjoff Naxos"
+                         class="foto-perfume">
                     <span class="uso">Noche · Dulce Especiado</span>
                     <h3>Naxos · Xerjoff</h3>
                     <p class="notas"><strong>Salida:</strong> Lavanda, bergamota y limón · <strong>Corazón:</strong> Miel, canela y cachemira · <strong>Fondo:</strong> Hoja de tabaco y vainilla</p>
                     <p class="descripcion">Mezcla vibrante de cítricos frescos sobre un fondo cálido de tabaco dulce, miel y vainilla.</p>
-                    <a href="#catalogo" class="enlace-detalle">Ver ficha del producto</a>
+                    <a href="catalogo.html" class="enlace-detalle">Ver ficha del producto</a>
+                </article>
+
+                <article class="tarjeta-perfume">
+                    <img src="img/nishane nefs.jpg"
+                         alt="Frasco dorado con celosía de Nishane Nefs"
+                         class="foto-perfume">
+                    <span class="uso">Noche · Oriental Intenso</span>
+                    <h3>Nefs · Nishane</h3>
+                    <p class="notas"><strong>Salida:</strong> Azafrán, miel e higo · <strong>Corazón:</strong> Rosa, osmanto y nuez moscada · <strong>Fondo:</strong> Oud, cuero y ámbar</p>
+                    <p class="descripcion">Fragancia nicho opulenta y profunda que combina notas orientales con un acabado amaderado.</p>
+                    <a href="catalogo.html" class="enlace-detalle">Ver ficha del producto</a>
+                </article>
+
+                <article class="tarjeta-perfume">
+                    <img src="img/baccarat504.jpg"
+                         alt="Frasco transparente con etiqueta roja de Baccarat Rouge 540"
+                         class="foto-perfume">
+                    <span class="uso">Día / Noche · Amaderado Ámbar</span>
+                    <h3>Baccarat Rouge 540</h3>
+                    <p class="notas"><strong>Salida:</strong> Azafrán y jazmín · <strong>Corazón:</strong> Amberwood y ámbar gris · <strong>Fondo:</strong> Resina de abeto y cedro</p>
+                    <p class="descripcion">Aroma inconfundible y elegante con un equilibrio entre dulzor cristalino y maderas cálidas.</p>
+                    <a href="catalogo.html" class="enlace-detalle">Ver ficha del producto</a>
+                </article>
+
+                <article class="tarjeta-perfume">
+                    <img src="img/erba pura.jpg"
+                         alt="Frasco turquesa con tapón dorado de Xerjoff Erba Pura"
+                         class="foto-perfume">
+                    <span class="uso">Día · Afrutado Fresco</span>
+                    <h3>Erba Pura · Xerjoff</h3>
+                    <p class="notas"><strong>Salida:</strong> Naranja siciliana y bergamota · <strong>Corazón:</strong> Cesta de frutas mediterráneas · <strong>Fondo:</strong> Almizcle blanco y vainilla</p>
+                    <p class="descripcion">Fragancia luminosa y envolvente con un acorde frutal limpio sobre una base suave de almizcle.</p>
+                    <a href="catalogo.html" class="enlace-detalle">Ver ficha del producto</a>
                 </article>
             </section>
         </section>
@@ -112,6 +128,21 @@
             </section>
         </section>
 
+        <section class="zona-audio">
+            <header class="titulo-seccion">
+                <h2>Ambiente de nuestro taller</h2>
+                <p>Escucha el sonido ambiental de nuestro espacio de creación artesanal.</p>
+            </header>
+            <div class="caja-audio">
+                <p>Sesión sonora del laboratorio Aroma Craft</p>
+                <audio controls>
+                    <source src="ambiente-taller.mp3" type="audio/mpeg">
+                    <source src="ambiente-taller.wav" type="audio/wav">
+                    Tu navegador no soporta el elemento de audio.
+                </audio>
+            </div>
+        </section>
+
         <section id="asesoria" class="asesoria">
             <article class="caja-asesoria">
                 <h2>Asesoramiento y prueba gratuita</h2>
@@ -119,7 +150,7 @@
                     Si no sabes qué notas encajan contigo, rellena nuestro cuestionario de gustos. 
                     Además, con cada creación te enviamos un vial de muestra para que lo pruebes antes de abrir tu frasco.
                 </p>
-                <a href="#asesoria" class="boton-rojo">Hacer cuestionario</a>
+                <a href="asesoria.html" class="boton-rojo">Hacer cuestionario</a>
             </article>
         </section>
 
@@ -130,14 +161,19 @@
             <h3>Aroma Craft</h3>
             <p>Tienda de colonias y perfumes personalizados.</p>
         </section>
-        <nav class="pie-enlaces">
+        <nav class="pie-enlaces" aria-label="Enlaces del pie de página">
             <ul>
-                <li><a href="#asesoria">Preguntas frecuentes</a></li>
-                <li><a href="#asesoria">Envío de muestras</a></li>
-                <li><a href="#asesoria">Contacto</a></li>
+                <li><a href="asesoria.html">Preguntas frecuentes</a></li>
+                <li><a href="asesoria.html">Envío de muestras</a></li>
+                <li><a href="asesoria.html">Contacto</a></li>
             </ul>
         </nav>
-        <p class="copy">Aroma Craft · Proyecto UT2 Diseño de Interfaces Web</p>
+        <p class="copy">Aroma Craft · Proyecto UT3 Diseño de Interfaces Web</p>
+        <p class="sello-w3c">
+            <a href="https://jigsaw.w3.org/css-validator/check/referer">
+                <img src="https://jigsaw.w3.org/css-validator/images/vcss" alt="¡CSS Válido!">
+            </a>
+        </p>
     </footer>
 
 </body>

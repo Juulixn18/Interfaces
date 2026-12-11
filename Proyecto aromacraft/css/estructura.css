@@ -1,0 +1,102 @@
+/* Estructura general con Grid */
+body.pagina-grid {
+    min-height: 100vh;
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: 75px 1fr auto;
+    grid-template-areas:
+        "cabecera"
+        "principal"
+        "pie";
+}
+
+/* Cabecera fija con Flexbox */
+header.cabecera {
+    grid-area: cabecera;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 75px;
+    background-color: #1A1A1A;
+    border-bottom: 1px solid #2C3E35;
+    padding: 0 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 100;
+}
+
+.menu ul {
+    list-style: none;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 1.8rem;
+}
+
+main.principal {
+    grid-area: principal;
+}
+
+/* Portada */
+section.portada {
+    max-width: 1050px;
+    margin: 0 auto;
+    padding: 4.5rem 5% 4rem 5%;
+    text-align: center;
+    border-bottom: 1px solid #2C3E35;
+}
+
+.botones-portada {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1.2rem;
+    flex-wrap: wrap;
+}
+
+/* Secciones generales */
+.tendencias,
+.creador,
+.asesoria,
+.zona-audio,
+.contenido-interno {
+    max-width: 1150px;
+    margin: 0 auto;
+    padding: 4rem 5%;
+}
+
+/* Rejillas con Grid */
+.lista-perfumes {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 1.5rem;
+}
+
+.lista-pasos {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 1.5rem;
+}
+
+/* Footer con Grid */
+footer.pie {
+    grid-area: pie;
+    border-top: 1px solid #2C3E35;
+    padding: 2.5rem 5%;
+    display: grid;
+    grid-template-columns: 1fr;
+    justify-items: center;
+    gap: 1rem;
+    text-align: center;
+}
+
+.pie-enlaces ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1.8rem;
+    flex-wrap: wrap;
+}

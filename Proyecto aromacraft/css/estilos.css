@@ -1,37 +1,13 @@
-/* Modelo de caja global */
-* {
-    box-sizing: border-box;
-    margin: 0;
-    padding: 0;
-}
-
-body {
-    background-color: #1A1A1A;
-    color: #F4F1EA;
-    font-family: 'Playfair', serif;
-    line-height: 1.6;
-}
-
-h1, h2, h3 {
-    font-family: 'Playfair Display SC', serif;
-    font-weight: 400;
-    color: #F4F1EA;
-}
-
-/* Cabecera fija */
-header.cabecera {
-    position: fixed;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 75px;
-    background-color: #1A1A1A;
-    border-bottom: 1px solid #2C3E35;
-    padding: 0 5%;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    z-index: 100;
+@keyframes aparecer {
+    0% {
+        opacity: 0.7;
+    }
+    50% {
+        opacity: 1;
+    }
+    100% {
+        opacity: 0.7;
+    }
 }
 
 .logo {
@@ -42,39 +18,19 @@ header.cabecera {
     text-decoration: none;
 }
 
-/* Selector descendiente */
-.menu ul {
-    list-style: none;
-    display: flex;
-    gap: 1.8rem;
-}
-
 .menu a {
     color: #E8D5C4;
     text-decoration: none;
     font-size: 1rem;
     padding-bottom: 3px;
     border-bottom: 2px solid transparent;
+    transition: color 0.3s, border-bottom-color 0.3s;
 }
 
-/* Pseudo-clase hover */
-.menu a:hover {
+.menu a:hover,
+.menu a.activa {
     color: #F4F1EA;
     border-bottom-color: #8B0000;
-}
-
-/* Compensación del header fijo */
-main.principal {
-    padding-top: 75px;
-}
-
-/* Portada */
-section.portada {
-    max-width: 1050px;
-    margin: 0 auto;
-    padding: 5.5rem 5% 4.5rem 5%;
-    text-align: center;
-    border-bottom: 1px solid #2C3E35;
 }
 
 .etiqueta-superior {
@@ -83,6 +39,7 @@ section.portada {
     text-transform: uppercase;
     letter-spacing: 0.12em;
     margin-bottom: 1rem;
+    animation: aparecer 3s infinite;
 }
 
 section.portada h1 {
@@ -98,13 +55,7 @@ section.portada h1 {
     margin: 0 auto 2rem auto;
 }
 
-.botones-portada {
-    display: flex;
-    justify-content: center;
-    gap: 1.2rem;
-    flex-wrap: wrap;
-}
-
+/* Botones */
 .boton-rojo {
     display: inline-block;
     background-color: #8B0000;
@@ -113,6 +64,7 @@ section.portada h1 {
     padding: 0.85rem 1.8rem;
     border: 1px solid #8B0000;
     font-family: 'Playfair Display SC', serif;
+    transition: background-color 0.3s, border-color 0.3s;
 }
 
 .boton-rojo:hover {
@@ -128,20 +80,12 @@ section.portada h1 {
     padding: 0.85rem 1.8rem;
     border: 1px solid #E8D5C4;
     font-family: 'Playfair Display SC', serif;
+    transition: background-color 0.3s, color 0.3s;
 }
 
 .boton-borde:hover {
     background-color: #E8D5C4;
     color: #1A1A1A;
-}
-
-/* Secciones generales */
-.tendencias,
-.creador,
-.asesoria {
-    max-width: 1150px;
-    margin: 0 auto;
-    padding: 4rem 5%;
 }
 
 .titulo-seccion {
@@ -158,14 +102,7 @@ section.portada h1 {
     color: #E8D5C4;
 }
 
-/* Catálogo y tarjetas */
-.lista-perfumes {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-    gap: 1.5rem;
-}
-
-
+/* Tarjetas de perfumes */
 article.tarjeta-perfume {
     background-color: #2C3E35;
     border: 1px solid #E8D5C4;
@@ -173,10 +110,19 @@ article.tarjeta-perfume {
     display: flex;
     flex-direction: column;
     justify-content: space-between;
+    transition: border-color 0.3s;
 }
 
 article.tarjeta-perfume:hover {
     border-color: #8B0000;
+}
+
+.foto-perfume {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    margin-bottom: 1rem;
+    border: 1px solid #1A1A1A;
 }
 
 .uso {
@@ -222,12 +168,6 @@ article.tarjeta-perfume h3 {
     border-bottom: 1px solid #2C3E35;
 }
 
-.lista-pasos {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-    gap: 1.5rem;
-}
-
 article.paso {
     background-color: #1A1A1A;
     border: 1px solid #2C3E35;
@@ -252,6 +192,21 @@ article.paso p {
     font-size: 0.95rem;
 }
 
+/* Bloque audio */
+.caja-audio {
+    background-color: #2C3E35;
+    border: 1px solid #E8D5C4;
+    padding: 2rem;
+    text-align: center;
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+.caja-audio p {
+    color: #E8D5C4;
+    margin-bottom: 1rem;
+}
+
 /* Bloque asesoría */
 article.caja-asesoria {
     background-color: #2C3E35;
@@ -271,12 +226,6 @@ article.caja-asesoria p {
 }
 
 /* Footer */
-footer.pie {
-    border-top: 1px solid #2C3E35;
-    padding: 2.5rem 5%;
-    text-align: center;
-}
-
 .pie-info h3 {
     font-size: 1.25rem;
     margin-bottom: 0.4rem;
@@ -284,16 +233,6 @@ footer.pie {
 
 .pie-info p {
     color: #E8D5C4;
-    margin-bottom: 1.2rem;
-}
-
-.pie-enlaces ul {
-    list-style: none;
-    display: flex;
-    justify-content: center;
-    gap: 1.8rem;
-    flex-wrap: wrap;
-    margin-bottom: 1.2rem;
 }
 
 .pie-enlaces a {
@@ -310,4 +249,10 @@ footer.pie {
 .copy {
     color: #E8D5C4;
     font-size: 0.85rem;
+}
+
+.sello-w3c img {
+    border: 0;
+    width: 88px;
+    height: 31px;
 }
