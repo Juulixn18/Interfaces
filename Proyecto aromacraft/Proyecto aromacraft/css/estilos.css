@@ -120,7 +120,8 @@ article.tarjeta-perfume:hover {
 .foto-perfume {
     width: 100%;
     height: 220px;
-    object-fit: cover;
+    object-fit: contain;
+    background-color: #000000;
     margin-bottom: 1rem;
     border: 1px solid #1A1A1A;
 }
@@ -132,7 +133,7 @@ article.tarjeta-perfume:hover {
     margin-bottom: 0.6rem;
 }
 
-article.tarjeta-perfume h3 {
+article.tarjeta-perfume .nombre-perfume {
     font-size: 1.3rem;
     margin-bottom: 0.8rem;
 }
@@ -182,6 +183,7 @@ article.paso {
     margin-bottom: 0.4rem;
 }
 
+article.paso h2,
 article.paso h3 {
     font-size: 1.15rem;
     margin-bottom: 0.6rem;
@@ -190,21 +192,6 @@ article.paso h3 {
 article.paso p {
     color: #E8D5C4;
     font-size: 0.95rem;
-}
-
-/* Bloque audio */
-.caja-audio {
-    background-color: #2C3E35;
-    border: 1px solid #E8D5C4;
-    padding: 2rem;
-    text-align: center;
-    max-width: 700px;
-    margin: 0 auto;
-}
-
-.caja-audio p {
-    color: #E8D5C4;
-    margin-bottom: 1rem;
 }
 
 /* Bloque asesoría */
@@ -255,4 +242,200 @@ article.caja-asesoria p {
     border: 0;
     width: 88px;
     height: 31px;
+}
+.foto-perfume.fondo-blanco {
+    background-color: #FFFFFF;
+}
+
+.oculto {
+    display: none;
+}
+
+article.tarjeta-perfume.oculto {
+    display: none;
+}
+
+article.tarjeta-perfume .boton-rojo {
+    margin-top: 1rem;
+    text-align: center;
+}
+
+/* Boton del menu (solo se ve en movil) */
+.boton-menu {
+    background: none;
+    border: 1px solid #E8D5C4;
+    color: #F4F1EA;
+    font-size: 1.4rem;
+    padding: 0.2rem 0.7rem;
+    cursor: pointer;
+}
+
+.boton-ficha {
+    background: none;
+    border-top: 0;
+    border-left: 0;
+    border-right: 0;
+    font-family: inherit;
+    font-size: 1rem;
+    cursor: pointer;
+}
+
+/* Ventana de la ficha */
+.ficha {
+    margin: auto;
+    width: 92%;
+    max-width: 700px;
+    max-height: 90vh;
+    padding: 2rem;
+    background-color: #2C3E35;
+    color: #F4F1EA;
+    border: 1px solid #E8D5C4;
+    text-align: center;
+}
+
+.ficha::backdrop {
+    background-color: rgba(0, 0, 0, 0.8);
+}
+
+.ficha.abierto {
+    animation: entrar 0.3s;
+}
+
+@keyframes entrar {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.ficha-foto {
+    display: block;
+    width: 100%;
+    max-height: 45vh;
+    object-fit: contain;
+    background-color: #000000;
+    margin: 1rem 0;
+}
+
+.ficha-foto.fondo-blanco {
+    background-color: #FFFFFF;
+}
+
+.cerrar-ficha {
+    float: right;
+    background: none;
+    border: 1px solid #E8D5C4;
+    color: #F4F1EA;
+    padding: 0.3rem 0.7rem;
+    cursor: pointer;
+}
+
+body.sin-scroll {
+    overflow: hidden;
+}
+
+/* Formularios */
+.formulario {
+    background-color: #2C3E35;
+    border: 1px solid #E8D5C4;
+    padding: 2rem;
+}
+
+.formulario h2 {
+    margin-bottom: 1.5rem;
+    text-align: center;
+}
+
+.campo {
+    margin-bottom: 0.8rem;
+}
+
+.campo label {
+    display: block;
+    margin-bottom: 0.3rem;
+}
+
+.campo input,
+.campo select,
+.campo textarea,
+.buscador input {
+    width: 100%;
+    padding: 0.6rem;
+    background-color: #1A1A1A;
+    color: #F4F1EA;
+    border: 1px solid #E8D5C4;
+    font-family: inherit;
+    font-size: 1rem;
+}
+
+.campo .casilla input {
+    width: auto;
+    margin-right: 0.4rem;
+}
+
+.campo .con-error {
+    border: 2px solid #FF8A80;
+}
+
+.error {
+    color: #FF8A80;
+    font-size: 0.9rem;
+    min-height: 1.4rem;
+}
+
+.formulario button {
+    cursor: pointer;
+}
+
+.mensaje-ok {
+    margin-top: 1rem;
+    border: 1px solid #E8D5C4;
+    padding: 0.8rem;
+}
+
+.mensaje-ok.oculto {
+    display: none;
+}
+
+.buscador {
+    max-width: 500px;
+    margin: 0 auto 2rem auto;
+    text-align: center;
+}
+
+/* Acordeon de preguntas */
+.preguntas h2 {
+    text-align: center;
+    margin-bottom: 1.5rem;
+}
+
+.preguntas details {
+    border: 1px solid #2C3E35;
+    padding: 1rem;
+    margin-bottom: 0.8rem;
+}
+
+.preguntas summary {
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.preguntas details p {
+    margin-top: 0.8rem;
+    color: #E8D5C4;
+}
+
+/* Para ver donde estas cuando navegas con el tabulador */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible,
+summary:focus-visible {
+    outline: 2px solid #E8D5C4;
+    outline-offset: 3px;
 }

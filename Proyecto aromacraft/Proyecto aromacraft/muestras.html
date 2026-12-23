@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Envío de muestras | Aroma Craft</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display+SC:wght@400;700&family=Playfair:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/moodboard.css">
+    <link rel="stylesheet" href="css/estructura.css">
+    <link rel="stylesheet" href="css/estilos.css">
+    <script src="js/app.js" defer></script>
+</head>
+<body class="pagina-grid">
+
+    <header class="cabecera">
+        <a href="index.html" class="logo">Aroma Craft</a>
+        <button type="button" class="boton-menu" aria-expanded="false" aria-controls="menu-principal" aria-label="Abrir menú">&#9776;</button>
+        <nav id="menu-principal" class="menu" aria-label="Menú principal">
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="catalogo.html">Catálogo y búsqueda</a></li>
+                <li><a href="creador.html">Creador de perfumes</a></li>
+                <li><a href="asesoria.html">Sobre nosotros / Asesoría</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="principal">
+        <section class="portada">
+            <p class="etiqueta-superior">Prueba antes de comprar</p>
+            <h1>Envío de muestras</h1>
+            <p class="texto-portada">Pide un vial de 2 ml gratuito y pruébalo en tu piel.</p>
+        </section>
+
+        <div class="contenido-interno">
+            <form id="form-muestras" class="formulario" action="#" method="post">
+                <h2>Pide tu muestra</h2>
+                <div class="campo">
+                    <label for="nombre">Nombre</label>
+                    <input type="text" id="nombre" name="nombre" required minlength="3" autocomplete="name" aria-describedby="error-nombre">
+                    <p class="error" id="error-nombre"></p>
+                </div>
+                <div class="campo">
+                    <label for="email">Correo electrónico</label>
+                    <input type="email" id="email" name="email" required autocomplete="email" aria-describedby="error-email">
+                    <p class="error" id="error-email"></p>
+                </div>
+                <div class="campo">
+                    <label for="perfume">Perfume</label>
+                    <select id="perfume" name="perfume" required aria-describedby="error-perfume">
+                        <option value="">Elige una opción</option>
+                        <option value="naxos">Naxos · Xerjoff</option>
+                        <option value="nefs">Nefs · Nishane</option>
+                        <option value="baccarat">Baccarat Rouge 540</option>
+                        <option value="erba">Erba Pura · Xerjoff</option>
+                        <option value="propio">Mi fórmula personalizada</option>
+                    </select>
+                    <p class="error" id="error-perfume"></p>
+                </div>
+                <div class="campo">
+                    <label for="direccion">Dirección</label>
+                    <input type="text" id="direccion" name="direccion" required minlength="5" autocomplete="address-line1" aria-describedby="error-direccion">
+                    <p class="error" id="error-direccion"></p>
+                </div>
+                <div class="campo">
+                    <label for="ciudad">Ciudad</label>
+                    <input type="text" id="ciudad" name="ciudad" required minlength="2" aria-describedby="error-ciudad">
+                    <p class="error" id="error-ciudad"></p>
+                </div>
+                <div class="campo">
+                    <label for="cp">Código postal</label>
+                    <input type="text" id="cp" name="cp" required pattern="[0-9]{5}" inputmode="numeric" autocomplete="postal-code" aria-describedby="error-cp">
+                    <p class="error" id="error-cp"></p>
+                </div>
+                <div class="campo">
+                    <label class="casilla"><input type="checkbox" id="privacidad" name="privacidad" required aria-describedby="error-privacidad"> Acepto que se usen mis datos para responderme</label>
+                    <p class="error" id="error-privacidad"></p>
+                </div>
+                <button type="submit" class="boton-rojo">Pedir muestra</button>
+                <p class="mensaje-ok oculto" role="status">Formulario correcto. Como es un proyecto de clase, no se envía a ningún servidor.</p>
+            </form>
+        </div>
+    </main>
+
+    <footer class="pie">
+        <div class="pie-info">
+            <h3>Aroma Craft</h3>
+            <p>Tienda de colonias y perfumes personalizados.</p>
+        </div>
+        <nav class="pie-enlaces" aria-label="Enlaces del pie de página">
+            <ul>
+                <li><a href="asesoria.html#preguntas">Preguntas frecuentes</a></li>
+                <li><a href="muestras.html">Envío de muestras</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+            </ul>
+        </nav>
+        <p class="copy">Aroma Craft · Proyecto UT4 Diseño de Interfaces Web</p>
+        <p class="sello-w3c">
+            <a href="https://jigsaw.w3.org/css-validator/check/referer">
+                <img src="https://jigsaw.w3.org/css-validator/images/vcss" alt="¡CSS Válido!">
+            </a>
+        </p>
+    </footer>
+
+</body>
+</html>

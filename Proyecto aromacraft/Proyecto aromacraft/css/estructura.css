@@ -100,3 +100,49 @@ footer.pie {
     gap: 1.8rem;
     flex-wrap: wrap;
 }
+/* Para que la cabecera fija no tape los enlaces con # */
+#cuestionario,
+#preguntas {
+    scroll-margin-top: 75px;
+}
+
+.formulario,
+.preguntas {
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.lista-pasos + .formulario {
+    margin-top: 3rem;
+}
+
+/* Menu hamburguesa para movil */
+.boton-menu {
+    display: none;
+}
+
+@media (max-width: 800px) {
+    .boton-menu {
+        display: block;
+    }
+
+    .menu {
+        display: none;
+        position: absolute;
+        top: 75px;
+        left: 0;
+        width: 100%;
+        background-color: #1A1A1A;
+        border-bottom: 1px solid #2C3E35;
+        padding: 1rem 5%;
+    }
+
+    .menu.abierto {
+        display: block;
+    }
+
+    .menu ul {
+        flex-direction: column;
+        gap: 1rem;
+    }
+}

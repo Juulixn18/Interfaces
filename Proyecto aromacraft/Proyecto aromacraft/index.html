@@ -3,19 +3,21 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Aroma Craft | Tienda de perfumes y creación a medida</title>
+    <title>Tienda de perfumes y creación a medida | Aroma Craft</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Playfair+Display+SC:wght@400;700&family=Playfair:wght@400;600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/moodboard.css">
     <link rel="stylesheet" href="css/estructura.css">
     <link rel="stylesheet" href="css/estilos.css">
+    <script src="js/app.js" defer></script>
 </head>
 <body class="pagina-grid">
 
     <header class="cabecera">
         <a href="index.html" class="logo">Aroma Craft</a>
-        <nav class="menu" aria-label="Menú principal">
+        <button type="button" class="boton-menu" aria-expanded="false" aria-controls="menu-principal" aria-label="Abrir menú">&#9776;</button>
+        <nav id="menu-principal" class="menu" aria-label="Menú principal">
             <ul>
                 <li><a href="index.html" class="activa">Inicio</a></li>
                 <li><a href="catalogo.html">Catálogo y búsqueda</a></li>
@@ -48,49 +50,55 @@
 
             <div class="lista-perfumes">
                 <article class="tarjeta-perfume">
-                    <img src="img/sauvage%20dior.jpg"
-                         srcset="img/sauvage%20dior.jpg 400w, img/sauvage%20dior.jpg 1400w"
-                         sizes="(max-width: 600px) 400px, 1400px"
+                    <img src="img/sauvage%20dior-peq.jpg"
+                         srcset="img/sauvage%20dior-peq.jpg 700w, img/sauvage%20dior.jpg 1408w"
+                         sizes="(max-width: 600px) 90vw, 350px"
                          alt="Frasco azul oscuro con tapón dorado de Xerjoff Naxos"
                          class="foto-perfume">
                     <span class="uso">Noche · Dulce Especiado</span>
-                    <h3>Naxos · Xerjoff</h3>
+                    <h3 class="nombre-perfume">Naxos · Xerjoff</h3>
                     <p class="notas"><strong>Salida:</strong> Lavanda, bergamota y limón · <strong>Corazón:</strong> Miel, canela y cachemira · <strong>Fondo:</strong> Hoja de tabaco y vainilla</p>
                     <p class="descripcion">Mezcla vibrante de cítricos frescos sobre un fondo cálido de tabaco dulce, miel y vainilla.</p>
-                    <a href="catalogo.html" class="enlace-detalle">Ver ficha del producto</a>
+                    <button type="button" class="enlace-detalle boton-ficha">Ver ficha del producto</button>
                 </article>
 
                 <article class="tarjeta-perfume">
-                    <img src="img/nishane%20nefs.jpg"
+                    <img src="img/nishane%20nefs-peq.jpg"
+                         srcset="img/nishane%20nefs-peq.jpg 500w, img/nishane%20nefs.jpg 1100w"
+                         sizes="(max-width: 600px) 90vw, 350px"
                          alt="Frasco dorado con celosía de Nishane Nefs"
-                         class="foto-perfume">
+                         class="foto-perfume fondo-blanco">
                     <span class="uso">Noche · Oriental Intenso</span>
-                    <h3>Nefs · Nishane</h3>
+                    <h3 class="nombre-perfume">Nefs · Nishane</h3>
                     <p class="notas"><strong>Salida:</strong> Azafrán, miel e higo · <strong>Corazón:</strong> Rosa, osmanto y nuez moscada · <strong>Fondo:</strong> Oud, cuero y ámbar</p>
                     <p class="descripcion">Fragancia nicho opulenta y profunda que combina notas orientales con un acabado amaderado.</p>
-                    <a href="catalogo.html" class="enlace-detalle">Ver ficha del producto</a>
+                    <button type="button" class="enlace-detalle boton-ficha">Ver ficha del producto</button>
                 </article>
 
                 <article class="tarjeta-perfume">
-                    <img src="img/baccarat504.jpg"
+                    <img src="img/baccarat504-peq.jpg"
+                         srcset="img/baccarat504-peq.jpg 700w, img/baccarat504.jpg 1408w"
+                         sizes="(max-width: 600px) 90vw, 350px"
                          alt="Frasco transparente con etiqueta roja de Baccarat Rouge 540"
                          class="foto-perfume">
                     <span class="uso">Día / Noche · Amaderado Ámbar</span>
-                    <h3>Baccarat Rouge 540</h3>
+                    <h3 class="nombre-perfume">Baccarat Rouge 540</h3>
                     <p class="notas"><strong>Salida:</strong> Azafrán y jazmín · <strong>Corazón:</strong> Amberwood y ámbar gris · <strong>Fondo:</strong> Resina de abeto y cedro</p>
                     <p class="descripcion">Aroma inconfundible y elegante con un equilibrio entre dulzor cristalino y maderas cálidas.</p>
-                    <a href="catalogo.html" class="enlace-detalle">Ver ficha del producto</a>
+                    <button type="button" class="enlace-detalle boton-ficha">Ver ficha del producto</button>
                 </article>
 
                 <article class="tarjeta-perfume">
-                    <img src="img/erba%20pura.jpg"
+                    <img src="img/erba%20pura-peq.jpg"
+                         srcset="img/erba%20pura-peq.jpg 700w, img/erba%20pura.jpg 1408w"
+                         sizes="(max-width: 600px) 90vw, 350px"
                          alt="Frasco turquesa con tapón dorado de Xerjoff Erba Pura"
                          class="foto-perfume">
                     <span class="uso">Día · Afrutado Fresco</span>
-                    <h3>Erba Pura · Xerjoff</h3>
+                    <h3 class="nombre-perfume">Erba Pura · Xerjoff</h3>
                     <p class="notas"><strong>Salida:</strong> Naranja siciliana y bergamota · <strong>Corazón:</strong> Cesta de frutas mediterráneas · <strong>Fondo:</strong> Almizcle blanco y vainilla</p>
                     <p class="descripcion">Fragancia luminosa y envolvente con un acorde frutal limpio sobre una base suave de almizcle.</p>
-                    <a href="catalogo.html" class="enlace-detalle">Ver ficha del producto</a>
+                    <button type="button" class="enlace-detalle boton-ficha">Ver ficha del producto</button>
                 </article>
             </div>
         </section>
@@ -128,21 +136,6 @@
             </div>
         </section>
 
-        <section class="zona-audio">
-            <header class="titulo-seccion">
-                <h2>Ambiente de nuestro taller</h2>
-                <p>Escucha el sonido ambiental de nuestro espacio de creación artesanal.</p>
-            </header>
-            <div class="caja-audio">
-                <p>Sesión sonora del laboratorio Aroma Craft</p>
-                <audio controls>
-                    <source src="media/ambiente-taller.mp3" type="audio/mpeg">
-                    <source src="media/ambiente-taller.wav" type="audio/wav">
-                    Tu navegador no soporta el elemento de audio.
-                </audio>
-            </div>
-        </section>
-
         <div id="asesoria" class="asesoria">
             <article class="caja-asesoria">
                 <h2>Asesoramiento y prueba gratuita</h2>
@@ -150,9 +143,20 @@
                     Si no sabes qué notas encajan contigo, rellena nuestro cuestionario de gustos. 
                     Además, con cada creación te enviamos un vial de muestra para que lo pruebes antes de abrir tu frasco.
                 </p>
-                <a href="asesoria.html" class="boton-rojo">Hacer cuestionario</a>
+                <a href="asesoria.html#cuestionario" class="boton-rojo">Hacer cuestionario</a>
             </article>
         </div>
+
+
+        <dialog id="ficha" class="ficha" aria-labelledby="ficha-nombre">
+            <button type="button" class="cerrar-ficha" aria-label="Cerrar ficha">&#10005;</button>
+            <img id="ficha-foto" src="img/baccarat504-peq.jpg" alt="" class="ficha-foto">
+            <p id="ficha-uso" class="uso"></p>
+            <h2 id="ficha-nombre">Ficha del perfume</h2>
+            <p id="ficha-notas" class="notas"></p>
+            <p id="ficha-descripcion" class="descripcion"></p>
+            <a href="muestras.html" class="boton-rojo">Pedir muestra</a>
+        </dialog>
 
     </main>
 
@@ -163,12 +167,12 @@
         </div>
         <nav class="pie-enlaces" aria-label="Enlaces del pie de página">
             <ul>
-                <li><a href="asesoria.html">Preguntas frecuentes</a></li>
-                <li><a href="asesoria.html">Envío de muestras</a></li>
-                <li><a href="asesoria.html">Contacto</a></li>
+                <li><a href="asesoria.html#preguntas">Preguntas frecuentes</a></li>
+                <li><a href="muestras.html">Envío de muestras</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
             </ul>
         </nav>
-        <p class="copy">Aroma Craft · Proyecto UT3 Diseño de Interfaces Web</p>
+        <p class="copy">Aroma Craft · Proyecto UT4 Diseño de Interfaces Web</p>
         <p class="sello-w3c">
             <a href="https://jigsaw.w3.org/css-validator/check/referer">
                 <img src="https://jigsaw.w3.org/css-validator/images/vcss" alt="¡CSS Válido!">
